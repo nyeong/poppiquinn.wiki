@@ -3,7 +3,3 @@
 - 관리자
   - 웹에서 회원 목록을 보고 삭제할 수 있어야 하고
   - 위치 정보를 누가 언제 보냈는지 목록을 볼 수 있어야 한다
-
-- `GET /users`
-- `POST /users/info`
-- `POST /users/fetch`
